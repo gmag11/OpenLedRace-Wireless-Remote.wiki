@@ -6,7 +6,7 @@ EnigmaIOT is designed as an Arduino library so you will need to do build this wi
 
 The easiest way to build this firmware is using Arduino IDE.
 
-Open `EnigmaIOT-OLR_GW.ino` in the IDE. You need to have all these libraries installed on your Arduino IDE instance.
+Open [`EnigmaIOT-OLR_GW.ino`](https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/master/EnigmaIOT-OLR_GW/EnigmaIOT-OLR_GW.ino) in the IDE. You need to have all these libraries installed on your Arduino IDE instance.
 
 Some can be installed with Library Manager
 
