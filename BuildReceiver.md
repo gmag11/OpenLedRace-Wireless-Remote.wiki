@@ -27,9 +27,7 @@ Before building you will need to have ESP8266 Arduino core installed. If you nee
 
 You need to adjust build settings like attached picture.
 
-![image-20200306133651873](img/Arduino configuration esp8266 receiver.png)
-
-You need to 
+![image-20200306133651873](https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/dev/img/Arduino%20configuration%20esp8266%20receiver.png?raw=true)
 
 
 
@@ -39,14 +37,14 @@ Make sure you have ESP32 Arduino core installed. If not follow instructions [her
 
 Adjust settings according your board. This is the one I used.
 
-![image-20200306135608730](img\Arduino configuration esp32 receiver.png)
+![image-20200306135608730](https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/dev/img/Arduino%20configuration%20esp32%20receiver.png?raw=true)
 
 ### Hardware setup
 
 #### ESP8266
 
-<img src="img\Receiver_connection_esp8266_bb.png" style="zoom: 50%;" />
+<img src="https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/dev/img/Receiver_connection_esp8266_bb.png?raw=true" style="zoom: 50%;" />
 
 #### ESP32
 
-<img src="img\Receiver_connection_esp32_bb.png" style="zoom:50%;" />
+<img src="https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/dev/img/Receiver_connection_esp32_bb.png?raw=true" style="zoom:50%;" />
