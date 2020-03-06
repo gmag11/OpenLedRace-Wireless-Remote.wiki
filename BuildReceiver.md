@@ -1,6 +1,4 @@
-In order to connect you need an EnigmaIOT gateway acting as a controllers receiver. It simulates wired controllers using ESP32/ESP8266 general purpose I/O pins. Current OpenLedRace implementation allows up to 4 controllers to be connected.
-
-EnigmaIOT can cope with a number of nodes much more higher than this number, so it will not be a limitation.
+In order to connect remote controllers to OpenLedRace you need an EnigmaIOT gateway acting as a receiver. It simulates wired controllers using ESP32/ESP8266 general purpose I/O pins. Current OpenLedRace implementation allows up to 4 controllers to be connected. EnigmaIOT can cope with a number of nodes much more higher than this number, so it will not be a limitation.
 
 EnigmaIOT is designed as an Arduino library so you will need to do build this within this framework.
 
@@ -22,3 +20,7 @@ Some can be installed with Library Manager
 To install these ones you need to download them from repository 
 - [EnigmaIOT](https://github.com/gmag11/EnigmaIOT)
 - [CryptoArduino](https://github.com/gmag11/CryptoArduino) (forked from [rweather/arduinolibs](https://github.com/rweather/arduinolibs))
+
+
+
+![image-20200306133031067](Arduino configuration esp8266.png)
