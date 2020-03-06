@@ -21,6 +21,32 @@ To install these ones you need to download them from repository
 - [EnigmaIOT](https://github.com/gmag11/EnigmaIOT)
 - [CryptoArduino](https://github.com/gmag11/CryptoArduino) (forked from [rweather/arduinolibs](https://github.com/rweather/arduinolibs))
 
+#### Building on ESP8266
+
+Before building you will need to have ESP8266 Arduino core installed. If you need it you can follow instructions on their repository [here](https://github.com/esp8266/Arduino#installing-with-boards-manager).
+
+You need to adjust build settings like attached picture.
+
+![image-20200306133651873](img/Arduino configuration esp8266 receiver.png)
+
+You need to 
 
 
-![image-20200306133031067](Arduino configuration esp8266.png)
+
+#### Building on ESP32
+
+Make sure you have ESP32 Arduino core installed. If not follow instructions [here](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md).
+
+Adjust settings according your board. This is the one I used.
+
+![image-20200306135608730](img\Arduino configuration esp32 receiver.png)
+
+### Hardware setup
+
+#### ESP8266
+
+<img src="img\Receiver_connection_esp8266_bb.png" style="zoom: 50%;" />
+
+#### ESP32
+
+<img src="img\Receiver_connection_esp32_bb.png" style="zoom:50%;" />
