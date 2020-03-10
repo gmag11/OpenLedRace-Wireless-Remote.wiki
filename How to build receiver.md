@@ -1,6 +1,6 @@
 In order to connect remote controllers to OpenLedRace you need an EnigmaIOT gateway acting as a receiver. It simulates wired controllers using ESP32/ESP8266 general purpose I/O pins. Current OpenLedRace implementation allows up to 4 controllers to be connected. EnigmaIOT can cope with a number of nodes much more higher than this number, so it will not be a limitation.
 
-EnigmaIOT is designed as an Arduino library so you will need to do build this within this framework.
+EnigmaIOT is designed as an Arduino library so you will need to build this within this framework.
 
 ### Building
 
@@ -41,10 +41,22 @@ Adjust settings according your board. This is the one I used.
 
 ### Hardware setup
 
+OpenLedRace runs on an Arduino board. Several boards are compatible. Go to [OLR web site](https://openledrace.net/) for help on how to connect your OpenLedRace setup. In next examples I use an Arduino UNO board.  Remember to adapt input pins to your needs.
+
 #### ESP8266
+
+ESP8266 has to be connected to Arduino board as the next drawing shows. 
 
 <img src="https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/master/img/Receiver_connection_esp8266_bb.png?raw=true" style="zoom: 50%;" />
 
+Channel 1 is connected to Arduino pin A0, and channels 2 to 4 to the adjacent pins. If you need to change them you need to adjust OpenLedRace code accordingly.
+
 #### ESP32
 
-<img src="https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/master/img/Receiver_connection_esp32_bb.png?raw=true" style="zoom:50%;" />
+Using ESP32 has some advantages. First, it will give you higher responsiveness. It may be unnoticeable though. Future improvements may be implemented on ESP32 boards only because it has higher hardware resources.
+
+Current code has pins 14, 27, 26 and 25 on ESP32 board to connect A0, A1, A2, A3 for channels 1 to 4.
+
+Setup is like this.
+
+<img src="https://github.com/gmag11/OpenLedRace-Wireless-Remote/blob/master/img/Receiver_connection_esp32_bb.png?raw=true" style="zoom:100%;" />
